@@ -29,7 +29,8 @@ milestoneguard-survey-analysis/
 │       └── survey_responses_cleaned.csv
 │
 ├── notebooks/
-│   └── 01_data_understanding_cleaning.ipynb
+│   ├── 01_data_understanding_cleaning.ipynb
+│   └── 02_exploratory_data_analysis.ipynb
 │
 └── README.md
 ```
@@ -54,16 +55,39 @@ milestoneguard-survey-analysis/
 - Questions 1–9 had no missing responses.
 - Question 10 was optional and had 36 submitted responses.
 
+## Phase 2: Exploratory Data Analysis
+
+### Work Completed
+
+- Analyzed response patterns across all 10 survey questions.
+- Examined task allocation and submission bottlenecks.
+- Explored task dependencies and communication challenges.
+- Analyzed student preferences for reminders and delay resolution.
+- Investigated advisor feedback and task transparency.
+- Grouped open-ended suggestions into common themes.
+- Created visualizations using Matplotlib.
+- Added interpretations connecting survey findings to potential MilestoneGuard features.
+
+### Key Findings
+
+- Many students organize task allocation as deadlines approach.
+- Combining files and formatting documents are major submission challenges.
+- Task dependencies frequently affect team progress.
+- Students experience difficulties tracking progress and finding important information in group chats.
+- Private reminders are the most preferred approach to handling delays.
+- Students value contribution tracking and document version management.
+- Notifications and reminders were the most frequently identified theme in open-ended suggestions.
+
 ## Tools and Libraries
 
 - Python
 - Pandas
+- NumPy
+- Matplotlib
 - Jupyter Notebook
-- Matplotlib (where applicable)
 
 ## Next Steps
 
-- Develop visualizations to communicate survey findings.
-- Explore patterns in student group-work experiences.
-- Investigate relationships between task allocation, communication, and submission challenges.
-- Identify insights that can inform MilestoneGuard feature development.
+- Explore relationships between different survey responses.
+- Identify and prioritize MilestoneGuard features based on the findings.
+- Develop further analysis to support feature planning and project design.
